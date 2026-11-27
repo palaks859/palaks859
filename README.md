@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Palak Soni 👋
+# Hi, I'm Palak Soni :woman_technologist:
 
-### Final-Year CSE Student · AI/ML · Backend · Full-Stack
+### Final-Year CSE Student · Full-Stack · Backend · AI/ML
 
-*I build practical software and intelligent applications, combining machine learning, backend systems, and full-stack development.*
+*I build practical software and intelligent applications, full-stack development, backend systems, and  combining machine learning .*
 
 <a href="https://github.com/palaks859"><img src="https://img.shields.io/badge/GitHub-palaks859-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/palak-soni-500524290"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
@@ -35,7 +35,7 @@ I'm a final-year Computer Science & Engineering undergraduate at **VIT Bhopal Un
 | 📅 **Graduation** | Expected 2027 |
 | 📊 **CGPA** | 7.84 |
 | 💼 **Experience** | AI/ML Intern, MPOnline Limited |
-| 🧠 **Interests** | Machine Learning, RAG systems, Backend Development, Full-Stack Applications |
+| 🧠 **Interests** |Full-Stack Applications, Machine Learning, RAG systems, Backend Development |
 | 🌱 **Currently building** | DocuMind, an enterprise document intelligence platform |
 
 ---
